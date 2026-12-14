@@ -128,21 +128,21 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
 .big-lines{font-size:clamp(40px,5vw,84px);margin:0}
 .copy p{font-size:16px;line-height:1.55;margin:0 0 16px;max-width:52ch}
-.copy .fill{opacity:.55}
+.copy .fill{opacity:.7}
 .copy .sign{font-family:var(--disp);font-size:26px;margin-top:22px}
 .cv{margin-top:100px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 40px}
-.cv h4{margin:0 0 6px;font-family:var(--disp);font-weight:400;font-size:24px;text-transform:uppercase}
+.cv h3{margin:0 0 6px;font-family:var(--disp);font-weight:400;font-size:24px;text-transform:uppercase}
 .cv-row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1.5px solid var(--ink);font-size:14px}
 .cv-row b{font-weight:700}
 .cv-row span{text-align:right}
-.cv-row.fill{opacity:.55}
+.cv-row.fill{opacity:.7}
 
 /* ---------- footer ---------- */
 .foot{background:var(--black);color:var(--red);padding-top:110px;padding-bottom:34px}
 .foot-big{font-size:clamp(90px,17vw,300px);margin:0;line-height:.8}
 .foot-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:60px;border-top:1.5px solid var(--red);padding-top:18px}
 .foot-g a:hover{color:var(--paper)}
-.foot-g .fill{opacity:.55}
+.foot-g .fill{opacity:.7}
 .foot .foot-g{font-size:clamp(14px,1.15vw,17px);letter-spacing:.05em;line-height:1.45;margin-top:48px}
 .foot .foot-g .fc{text-transform:none;letter-spacing:.01em}
 .foot .foot-g a{transition:color .2s}
@@ -181,13 +181,13 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .mdlg-x:hover{color:var(--acc)}
 .mrow2{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
 .mf{display:block;margin-bottom:18px}
-.mf em{font-style:normal;opacity:.55;text-transform:none;letter-spacing:0}
+.mf em{font-style:normal;opacity:.7;text-transform:none;letter-spacing:0}
 .mf input,.mf textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--ink);padding:8px 0;border-radius:0;resize:vertical}
 .mf textarea{border:1.5px solid var(--ink);padding:10px}
 .mf input:focus,.mf textarea:focus{outline:0;border-color:var(--acc)}
 .merr{color:var(--acc);font-weight:700;font-size:13px;min-height:1em;margin:0 0 10px}
 .mfoot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-.mnote{opacity:.6}
+.mnote{opacity:.72}
 .msend{margin:0;font-size:clamp(22px,2.2vw,32px);padding:16px 22px 14px}
 .msend:hover{background:var(--ink);color:var(--red)}
 .mdone p{font-size:17px;line-height:1.5}
@@ -249,7 +249,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 /* ===== VARIANT B: bone + black, Elisava Sans display, red only as a signal ===== */
 :root{--red:#e8e3da;--acc:#d3271d;--ink:#101010;--black:#0e0e0d;--disp:"Elisava Sans","Helvetica Neue",Arial,sans-serif}
 .disp{font-weight:700;letter-spacing:-.045em;line-height:.84;text-transform:none}
-.logo,.menu-btn,.tab,.hero-go,.prow .n,.prow .go,.car-arrows button,.cv h4,.menu-close,.pp-close,.copy .sign{font-family:var(--sans);font-weight:700;letter-spacing:-.01em}
+.logo,.menu-btn,.tab,.hero-go,.prow .n,.prow .go,.car-arrows button,.cv h3,.menu-close,.pp-close,.copy .sign{font-family:var(--sans);font-weight:700;letter-spacing:-.01em}
 .logo{font-size:18px;letter-spacing:.02em;text-transform:uppercase}.logo::before{content:"";display:inline-block;width:9px;height:9px;background:var(--acc);margin-right:8px;vertical-align:1px}
 .menu-btn{font-size:13px;letter-spacing:.08em}
 .tab{background:var(--acc);color:#fff;font-size:12px;letter-spacing:.12em}
@@ -470,7 +470,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 /* big section titles inside project pages */
 .pg-h{grid-column:1/-1;display:flex;align-items:flex-start;gap:.14em;margin:0 0 clamp(26px,3.4vw,54px);font-family:var(--title);font-weight:900;text-transform:uppercase;font-size:clamp(64px,10.5vw,180px);line-height:.84;letter-spacing:-.005em}
-.pg-hn{flex:none;font-size:.24em;font-weight:800;color:var(--acc);line-height:1;padding-top:.32em;letter-spacing:.02em}
+.pg-hn{flex:none;font-size:max(.24em,19px);font-weight:800;color:var(--acc);line-height:1;padding-top:.32em;letter-spacing:.02em}
 .pg-h .ln{display:block;overflow:hidden;padding:.16em 0 .03em;margin-top:-.16em}
 .pg-h .ln>span{display:block;transform:translateY(105%);transition:transform 1.15s cubic-bezier(.2,.8,.2,1) .05s}
 .in .pg-h .ln>span,.pg-h.in .ln>span{transform:none}
@@ -500,6 +500,13 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media (min-width:821px){.pg-cbl{grid-column:2/span 3}.pg-cbm{grid-column:5/-2}}
 @media (max-width:820px){.pg-cbl,.pg-cbm{grid-column:1/-1}.pg-cbl{margin-bottom:14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal-line>span{transform:none}}
+/* touch targets + press feedback */
+.menu-btn{padding:14px 10px;margin:-14px -10px}
+.pp-close{padding:12px 10px;margin:-12px -10px}
+.pp-nav button{padding:12px 0;margin:-12px 0}
+.wip button,.pg-3dui button{transition:transform .16s cubic-bezier(.2,.8,.2,1),background .2s,color .2s}
+.wip button:active,.pg-3dui button:active{transform:scale(.97)}
+.pg-3d canvas:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
 /* midterm notice */
 .wip{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:16px;background:rgba(10,10,9,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:opacity .4s}
 .wip.off{opacity:0;pointer-events:none}
@@ -549,7 +556,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     <h2 class="arx-h disp">Arxiu</h2>
     <div class="arx-cnt cap" id="carCount">01 / 03</div>
     <div class="car-stage" id="carStage"><div class="car-ring" id="carRing"></div></div>
-    <div class="car-line" id="carLine" role="slider" aria-label="Moure l’arxiu" tabindex="0"><i class="knob" id="carKnob"></i></div>
+    <div class="car-line" id="carLine" role="slider" aria-label="Moure l’arxiu" aria-valuemin="1" aria-valuenow="1" tabindex="0"><i class="knob" id="carKnob"></i></div>
     <div class="car-info"><div class="cap" id="ciN">N°01 / 03</div><div class="disp" id="ciT">Aguantaflors</div></div>
     <div class="car-arrows"><button id="carPrev" aria-label="Imatge anterior">←</button><button id="carNext" aria-label="Imatge següent">→</button></div>
   </section>
@@ -573,24 +580,24 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       </div>
     </div>
     <div class="cv">
-      <div><h4>Educació</h4>
+      <div><h3>Educació</h3>
         <div class="cv-row"><b>Grau en Disseny i Innovació</b><span>ELISAVA · 2024 –</span></div>
         <div class="cv-row fill"><b>[Batxillerat]</b><span>[centre · any]</span></div></div>
-      <div><h4>Altres formacions</h4>
+      <div><h3>Altres formacions</h3>
         <div class="cv-row fill"><b>[curs o taller]</b><span>[centre · any]</span></div></div>
-      <div><h4>Experiència</h4>
+      <div><h3>Experiència</h3>
         <div class="cv-row fill"><b>[càrrec]</b><span>[empresa · anys]</span></div></div>
-      <div><h4>Programari</h4>
+      <div><h3>Programari</h3>
         <div class="cv-row fill"><b>[Rhino]</b><span>[avançat]</span></div>
         <div class="cv-row fill"><b>[KeyShot]</b><span>[mitjà]</span></div>
         <div class="cv-row fill"><b>[Photoshop]</b><span>[mitjà]</span></div>
         <div class="cv-row fill"><b>[Procreate]</b><span>[avançat]</span></div></div>
-      <div><h4>Idiomes</h4>
+      <div><h3>Idiomes</h3>
         <div class="cv-row"><b>Català</b><span>Natiu</span></div>
         <div class="cv-row"><b>Castellà</b><span>Natiu</span></div>
         <div class="cv-row fill"><b>Anglès</b><span>[nivell]</span></div>
         <div class="cv-row fill"><b>Francès</b><span>[nivell]</span></div></div>
-      <div><h4>Dades</h4>
+      <div><h3>Dades</h3>
         <div class="cv-row"><b>Ubicació</b><span>Barcelona · Andorra</span></div>
         <div class="cv-row"><b>Correu</b><span>xavibaromoles@gmail.com</span></div>
         <div class="cv-row"><b>Telèfon</b><span>00 376 666 233</span></div>
@@ -631,7 +638,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 <!-- project page -->
 <button class="pp-close" id="ppClose">TANCAR</button>
-<article class="pp" id="pp" aria-label="Projecte" inert></article>
+<div class="pp" id="pp" role="dialog" aria-modal="true" aria-label="Projecte" inert></div>
 
 <div class="float" id="float" aria-hidden="true"></div>
 
@@ -780,13 +787,13 @@ const N=SLIDES.length,MAXI=N-1,STEP=360/Math.max(N,9),car={pos:0,target:0};let c
 const lim=v=>clamp(v,-MAXI,0);
 const cards=SLIDES.map((sl,i)=>{const c=document.createElement("button");c.className="car-card";c.style.backgroundImage=`url(${sl.src})`;c.setAttribute("aria-label",PROJECTS[sl.p].t);
   c.onclick=()=>{if(dragMoved)return;const cur=Math.round(-car.pos);if(i!==cur){car.target=-i;return}openProject(sl.p)};ring.appendChild(c);return c});
-const line=$("#carLine"),knob=$("#carKnob");
+const line=$("#carLine"),knob=$("#carKnob");line.setAttribute("aria-valuemax",SLIDES.length);
 SLIDES.forEach((sl,i)=>{const f=MAXI?i/MAXI*100:50;line.insertAdjacentHTML("afterbegin",`<span class="tk" style="left:${f}%"></span><span class="lb" style="left:${f}%">${PROJECTS[sl.p].n}</span>`)});
 function layoutCar(){const W=innerWidth,H=innerHeight;cardH=Math.min(H*.44,480);if(W<760)cardH=Math.min(H*.36,340);cardW=cardH*.7;
   R=(cardW*1.18)/(2*Math.sin(Math.PI*STEP/360));cards.forEach(c=>{c.style.width=cardW+"px";c.style.height=cardH+"px";c.style.marginLeft=-cardW/2+"px";c.style.marginTop=-cardH/2+"px"});
   line.style.top=`calc(50% + ${cardH*.5+12+cardH*.3}px)`}
 let lastCI=-1;
-function carInfo(i){if(i===lastCI)return;lastCI=i;const p=PROJECTS[SLIDES[i].p];$("#ciT").textContent=p.t;$("#ciN").textContent=`N°${p.n} / ${total}`;$("#carCount").textContent=`${p.n} / ${total}`;line.setAttribute("aria-valuetext",p.t)}
+function carInfo(i){if(i===lastCI)return;lastCI=i;const p=PROJECTS[SLIDES[i].p];$("#ciT").textContent=p.t;$("#ciN").textContent=`N°${p.n} / ${total}`;$("#carCount").textContent=`${p.n} / ${total}`;line.setAttribute("aria-valuetext",p.t);line.setAttribute("aria-valuenow",i+1)}
 function carFrame(now){
   if(intro){const k=clamp((now-intro.t0)/intro.dur),e=1-Math.pow(1-k,4);car.pos=intro.from+(car.target-intro.from)*e;introX=(1-e)*innerWidth*.5;if(k>=1){intro=null;introX=0}}
   else car.pos+=(car.target-car.pos)*.09;
@@ -828,10 +835,10 @@ function galleryHTML(p){const g=p.gallery,L=p.t.toUpperCase();const half=Math.ce
   g.slice(1).forEach((src,k)=>parts.push(`<div class="ph" style="grid-column:${k%2?"8 / span 5":"span 6"};aspect-ratio:${k%2?"3/4":"4/5"};background-image:url(${src});${k%2?"margin-top:120px":""}"></div>`));
   return parts.join("")}
 /* one image slot: a real photo, or an empty placeholder to fill later */
-const cslot=(src,cls,label,cap)=>`<div class="${cls}">${slot(src,"",label)}${cap?`<div class="pg-cap cap">${cap}</div>`:""}</div>`;
-const slot=(src,cls,label)=>`<figure class="pg-ph ${cls} rv">${src?`<div class="im" style="background-image:url(${src})"></div>`:`<div class="im empty"><span class="cap">[${label}]</span></div>`}</figure>`;
+let curT="";const cslot=(src,cls,label,cap)=>`<div class="${cls}">${slot(src,"",label)}${cap?`<div class="pg-cap cap">${cap}</div>`:""}</div>`;
+const slot=(src,cls,label)=>`<figure class="pg-ph ${cls} rv">${src?`<div class="im" role="img" aria-label="${curT}" style="background-image:url(${src})"></div>`:`<div class="im empty"><span class="cap">[${label}]</span></div>`}</figure>`;
 let ppIO=null,ppBgIO=null;
-function openProject(i){const p=PROJECTS[i],nx=PROJECTS[(i+1)%PROJECTS.length],g=p.page;closeMenu();
+function openProject(i){const p=PROJECTS[i],nx=PROJECTS[(i+1)%PROJECTS.length],g=p.page;closeMenu();pp.setAttribute("aria-label","Projecte: "+p.t);curT=p.t;
   const dl=[["Any",p.y],...p.data],c=g.caps||{},N=PROJECTS.length,pv=PROJECTS[(i-1+N)%N];let sn=0;const no=()=>String(++sn).padStart(2,"0");const hd=(t,rv)=>`<h3 class="pg-h${rv?" rv":""}"><span class="pg-hn">${no()}</span><span class="ln"><span>${t}</span></span></h3>`;
   pp.innerHTML=`<section class="pp-hero"><div class="bg" style="background-image:url(${p.gallery[0]})"></div>
     <h1 class="pp-title disp">${p.t}</h1><div class="pp-year">${p.y}</div></section>
@@ -848,11 +855,11 @@ function openProject(i){const p=PROJECTS[i],nx=PROJECTS[(i+1)%PROJECTS.length],g
   <section class="pgs pgs-img wrap" style="--bgimg:url(${p.bg||p.gallery[p.gallery.length-1]})">
     <div class="pg-grid pg-txt rv">${hd("Concepte")}<div class="pg-p">${p.text.map(t=>`<p>${t}</p>`).join("")}</div></div>
     ${p.quote?`<div class="pg-grid"><blockquote class="pg-q rv"><p>“${p.quote[0]}”</p><cite class="cap">— ${p.quote[1]}</cite></blockquote></div>`:""}</section>
-  ${p.collage?`<section class="pgs pgs-black wrap"><div class="pg-col">${p.collage.map(r=>`<div class="pg-crow">${r.map(([src,ar])=>`<figure class="pg-ph rv" style="flex:${ar} 1 0;aspect-ratio:${ar}"><div class="im" style="background-image:url(${src})"></div></figure>`).join("")}</div>`).join("")}</div></section>`:""}
+  ${p.collage?`<section class="pgs pgs-black wrap"><div class="pg-col">${p.collage.map(r=>`<div class="pg-crow">${r.map(([src,ar])=>`<figure class="pg-ph rv" style="flex:${ar} 1 0;aspect-ratio:${ar}"><div class="im" role="img" aria-label="${curT}" style="background-image:url(${src})"></div></figure>`).join("")}</div>`).join("")}</div></section>`:""}
   <section class="pgs pgs-bone wrap">
     ${g.pair?`<div class="pg-grid pg-pair">${cslot(g.pair[0],"pg-a","Imatge",c.a)}${cslot(g.pair[1],"pg-b","Imatge",c.b)}</div>`:""}
     <div class="pg-grid pg-txt rv">${hd("Construcció")}<div class="pg-p">${(p.text2||["[Text sobre els materials, com s’ha construït i les decisions del procés.]"]).map(t=>`<p>${t}</p>`).join("")}</div></div>
-    ${p.m3d?`<div class="pg-3d"><canvas aria-label="Model 3D de ${p.t}"></canvas><div class="pg-3dui cap"><span>Model 3D · Arrossega per girar</span><button type="button">Obrir porta</button></div></div>`:""}</section>
+    ${p.m3d?`<div class="pg-3d"><canvas tabindex="0" role="img" aria-label="Model 3D de ${p.t}. Fes servir les fletxes per girar-lo."></canvas><div class="pg-3dui cap"><span>Model 3D · Arrossega per girar</span><button type="button">Obrir porta</button></div></div>`:""}</section>
   <section class="pgs pgs-black wrap"><div class="pg-grid">${hd("Procés",1)}</div>
     <div class="pg-grid pg-proc">${[0,1,2].map(k=>{const q=(g.proc||[])[k]||["",""];return `<div class="pg-prw" style="${g.procAr?"--par:"+g.procAr:""}">${slot(q[0],"pg-pr",q[1]||"Procés 0"+(k+1))}</div>`}).join("")}</div></section>
   <section class="pgs pgs-bone wrap"><div class="pg-grid pg-txt pg-role rv">${hd("El meu rol")}
@@ -933,6 +940,7 @@ function tanit3d(wrap){if(!wrap)return;
   cv.addEventListener("pointerdown",e=>{drag=true;lx=e.clientX;ly=e.clientY;vy=0;cv.setPointerCapture(e.pointerId);cv.style.cursor="grabbing"});
   cv.addEventListener("pointermove",e=>{if(!drag)return;const dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;yaw-=dx*.008;vy=-dx*.008;pitch=Math.min(.75,Math.max(.03,pitch+dy*.005));idle=0});
   const up=()=>{drag=false;cv.style.cursor=""};cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+  cv.addEventListener("keydown",e=>{const k={ArrowLeft:[-.25,0],ArrowRight:[.25,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];if(!k)return;e.preventDefault();yaw+=k[0];pitch=Math.min(.75,Math.max(.03,pitch+k[1]));idle=0});
   btn.onclick=()=>{doorT=doorT?0:1;btn.textContent=doorT?"Tancar porta":"Obrir porta"};
   const size=()=>{const r=wrap.getBoundingClientRect();if(!r.width)return;R.setSize(r.width,r.height,false);C.aspect=r.width/r.height;C.updateProjectionMatrix()};
   const ro=new ResizeObserver(size);ro.observe(wrap);size();
