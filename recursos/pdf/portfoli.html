@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<title>Xavi Baró — Portfoli 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&display=block" rel="stylesheet">
+<style>
+@font-face{font-family:"Elisava Sans";src:url(../../fonts/ElisavaSans-Regular.ttf) format("truetype");font-weight:400}
+@font-face{font-family:"Elisava Sans";src:url(../../fonts/ElisavaSans-Bold.ttf) format("truetype");font-weight:700}
+@page{size:1920px 1080px;margin:0}
+:root{--bone:#e8e3da;--ink:#101010;--black:#0e0e0d;--acc:#d3271d;--m:72px;
+  --title:"Big Shoulders Display",Impact,sans-serif;--sans:"Elisava Sans",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bone)}
+body{font-family:var(--sans);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:24px;line-height:1.45}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.pg{width:1920px;height:1080px;position:relative;overflow:hidden;background:var(--bone);break-after:page}
+.dark{background:var(--black);color:var(--bone)}
+.t{font-family:var(--title);font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-.005em}
+.k{font-size:16px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.acc{color:var(--acc)}
+.mut{opacity:.68}
+.ph{opacity:.5;font-style:italic}
+p+p{margin-top:.8em}
+/* running footer */
+.ft{position:absolute;left:var(--m);right:var(--m);bottom:40px;display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;z-index:3}
+.ft a{border-bottom:1px solid currentColor}
+.ft.on-img{color:var(--bone)}
+/* label + rule at the top of interior pages */
+.hd{position:absolute;left:var(--m);right:var(--m);top:48px;display:flex;justify-content:space-between;align-items:baseline;padding-bottom:14px;border-bottom:1.5px solid currentColor;z-index:3}
+.hd b{font-weight:700}
+.eye{display:inline-block;width:.42em;height:.62em;background:var(--acc);clip-path:polygon(0 100%,100% 100%,100% 0,0 75%);vertical-align:top;margin-right:.08em}
+
+/* 01 portada */
+.cv-photo{position:absolute;right:0;top:0;width:47%;height:100%}
+.cv-photo img{object-position:50% 30%;filter:grayscale(1) contrast(1.05)}
+.cv-photo .cv-cut{position:absolute;inset:0}
+.cv-places{position:absolute;left:0;right:0;top:60px;display:flex;flex-direction:column;align-items:center;font-size:205px;line-height:.86;color:#fff;opacity:.3;letter-spacing:-.01em}
+.cv-l{position:absolute;left:var(--m);top:64px;bottom:64px;width:52%;display:flex;flex-direction:column}
+.cv-name{font-size:280px;line-height:1.02;margin-top:70px}
+.cv-disc{font-size:72px;font-weight:700;letter-spacing:-.03em;line-height:1;margin-top:48px}
+.cv-uni{font-size:26px;margin-top:22px}
+.cv-to{margin-top:auto;display:flex;align-items:baseline;gap:22px;font-family:var(--title);font-weight:800;font-size:46px;text-transform:uppercase;letter-spacing:.01em}
+.cv-to .arrow{color:var(--acc)}
+
+/* 02 carta */
+.ct-ph{position:absolute;left:0;top:0;width:40%;height:100%}
+.ct-ph img{object-position:40% 50%}
+.ct-r{position:absolute;left:calc(40% + 96px);right:96px;top:140px}
+.ct-h{font-size:150px;margin:18px 0 44px}
+.ct-txt{max-width:66ch;font-size:23px}
+.ct-ph-box{margin-top:.8em;padding:18px 22px;border:1.5px dashed rgba(16,16,16,.35)}
+.ct-sign{margin-top:44px;display:flex;gap:48px;align-items:baseline}
+.ct-sign .t{font-size:56px}
+
+/* 03 cv */
+.cvp{padding:150px var(--m) 0}
+.cvp-h{font-size:180px}
+.cvp-g{display:grid;grid-template-columns:repeat(3,1fr);gap:72px;margin-top:64px}
+.cvp-g h3{font-size:16px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid rgba(232,227,218,.3)}
+.cvp-g section+section{margin-top:44px}
+.row{display:flex;justify-content:space-between;gap:24px;font-size:22px;line-height:1.35;padding:7px 0}
+.row span:last-child{text-align:right;opacity:.68}
+.row small{font-size:17px;opacity:.68;letter-spacing:.02em}
+.row a{border-bottom:1px solid rgba(232,227,218,.5)}
+
+/* 04 index */
+.ix-h{position:absolute;left:var(--m);top:120px;font-size:200px}
+.ix-g{position:absolute;left:var(--m);right:var(--m);top:330px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.ix-c{display:block}
+.ix-c .im{height:500px;overflow:hidden}
+.ix-c .meta{display:flex;align-items:baseline;gap:18px;margin-top:22px}
+.ix-c .n{font-family:var(--title);font-weight:800;font-size:30px;color:var(--acc)}
+.ix-c .tt{font-size:76px}
+.ix-c .ds{font-size:20px;margin-top:10px;opacity:.68}
+.ix-c .pp{margin-left:auto;font-size:16px;font-weight:700;letter-spacing:.12em}
+
+/* project cover */
+.pc-img{position:absolute;top:0;height:100%;width:56%}
+.pc-img.l{left:0}.pc-img.r{right:0}
+.pc-t{position:absolute;top:120px;bottom:120px;width:calc(44% - 2*var(--m));display:flex;flex-direction:column}
+.pc-t.r{right:var(--m)}.pc-t.l{left:var(--m)}
+.pc-n{font-family:var(--title);font-weight:800;font-size:40px;color:var(--acc)}
+.pc-tt{font-size:210px;margin:14px 0 18px}
+.pc-sub{font-size:30px;font-weight:700;letter-spacing:-.01em}
+.pc-txt{margin-top:auto;font-size:23px;max-width:60ch}
+.pc-dl{margin-top:32px;display:grid;grid-template-columns:auto 1fr;gap:6px 28px;font-size:18px;border-top:1.5px solid currentColor;padding-top:18px}
+.pc-dl dt{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:14px;padding-top:4px}
+
+/* interiors */
+.in{position:absolute;left:var(--m);right:var(--m);top:130px;bottom:96px}
+.big{font-size:120px}
+.col-txt{font-size:23px;max-width:60ch}
+.collab{margin-top:40px;padding-top:22px;border-top:1.5px solid currentColor}
+.collab .t{font-size:64px}
+.collab .t i{font-style:normal;color:var(--acc)}
+.collab p{font-size:20px;margin-top:14px}
+.rows{display:flex;flex-direction:column;gap:16px;height:100%}
+.in.rows{height:auto}
+.rows .r{display:flex;gap:16px;flex:1 1 0;min-height:0}
+.rows .r>div{min-width:0;overflow:hidden}
+.tasks{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tasks span{font-size:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:99px;padding:8px 16px}
+.quote{font-family:var(--title);font-weight:800;font-size:52px;line-height:.95;text-transform:uppercase}
+.quote cite{display:block;font-family:var(--sans);font-style:normal;font-size:16px;font-weight:700;letter-spacing:.12em;margin-top:14px;opacity:.68}
+
+/* closing */
+.end-h{position:absolute;left:var(--m);top:150px;font-size:380px}
+.end-c{position:absolute;left:var(--m);right:var(--m);bottom:140px;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;font-size:26px}
+.end-c a{border-bottom:1.5px solid rgba(232,227,218,.5)}
+</style>
+</head>
+<body>
+
+<!-- ============ 01 PORTADA ============ -->
+<section class="pg dark" id="portada">
+  <div class="cv-photo"><img src="../../img/hero.jpg" alt="Xavi Baró assegut a la cadira Kursiva, dissenyada i construïda per ell">
+    <div class="cv-places t" aria-hidden="true"><span>Andorra</span><span>Barcelona</span></div>
+    <img class="cv-cut" src="hero-cut.png" alt=""></div>
+  <div class="cv-l">
+    <h1 class="t cv-name"><span class="eye"></span>Xavi<br>Baró</h1>
+    <div class="cv-disc">Dissenyador de producte</div>
+    <div class="cv-uni mut">Grau en Disseny i Innovació · ELISAVA, Barcelona</div>
+    <div class="cv-to"><span>ELISAVA</span><span class="arrow">→</span><span class="ph" style="font-style:normal">[Empresa destinatària]</span></div>
+  </div>
+</section>
+
+<!-- ============ 02 CARTA ============ -->
+<section class="pg" id="carta">
+  <div class="ct-ph"><img src="../../img/tanit-p1.jpg" alt="Polint una peça de Tanit al taller d’ELISAVA"></div>
+  <div class="ct-r">
+    <div class="k acc">Carta de presentació</div>
+    <h2 class="t ct-h">Hola, soc el Xavi.</h2>
+    <div class="ct-txt">
+      <p>Soc estudiant de tercer curs del Grau en Disseny i Innovació a ELISAVA, Barcelona. Vinc d’Andorra, i créixer envoltat de muntanya m’ha fet mirar els objectes pel seu pes, pel seu material i per com envelleixen.</p>
+      <p>M’interessa el disseny de producte i de mobiliari fet amb materials honestos (fusta, pedra, formigó, acer) i la precisió tècnica del disseny d’automoció. Treballo amb les mans: maquetes, prototips a taller i fotografia del resultat. Per a mi, un projecte no s’acaba al render, s’acaba quan la peça existeix.</p>
+      <div class="ct-ph-box ph">[Per què vull fer pràctiques a <b>[empresa]</b>: què en conec, quins projectes seus m’interessen i què hi puc aportar.]</div>
+    </div>
+    <div class="ct-sign"><span class="t">Xavi Baró</span><a class="k mut" href="mailto:xavibaromoles@gmail.com">xavibaromoles@gmail.com</a></div>
+  </div>
+  <div class="ft"><span>Xavi Baró · Portfoli 2026</span><span>02</span></div>
+</section>
+
+<!-- ============ 03 CV ============ -->
+<section class="pg dark cvp" id="cv">
+  <div class="hd k" style="color:var(--bone)"><span>Currículum</span><span>Del més recent al més antic</span></div>
+  <h2 class="t cvp-h">Currículum</h2>
+  <div class="cvp-g">
+    <div>
+      <section><h3>Educació acadèmica</h3>
+        <div class="row"><span>Grau en Disseny i Innovació<br><small>ELISAVA, Barcelona</small></span><span>2024 – actualitat</span></div>
+        <div class="row"><span>Batxillerat Social i Econòmic</span><span>Col·legi Sant Ermengol</span></div>
+        <div class="row"><span>Educació Secundària (ESO)</span><span>Col·legi Anna Maria Janer</span></div></section>
+      <section><h3>Programari</h3>
+        <div class="row"><span>InDesign</span><span>Expert</span></div>
+        <div class="row"><span>Rhino</span><span>Alt</span></div>
+        <div class="row"><span>Photoshop</span><span>Alt</span></div>
+        <div class="row"><span>Procreate</span><span>Alt</span></div>
+        <div class="row"><span>KeyShot</span><span>Intermedi</span></div></section>
+    </div>
+    <div>
+      <section><h3>Experiència laboral</h3>
+        <div class="row"><span>Conductor de camió<br><small>Gramoter SL</small></span><span>jun – set 2025</span></div>
+        <div class="row"><span>Manteniment d’estadis<br><small>SAETDE</small></span><span>des 2024 – abr 2025</span></div>
+        <div class="row"><span>Agricultor i ramader<br><small>Borda Nova SLU</small></span><span>estius 2023 i 2024</span></div>
+        <div class="row"><span>Monitor de lleure<br><small>Naturland, Bosc de la Rabassa</small></span><span>jul – set 2022</span></div>
+        <div class="row"><span>Cambrer<br><small>Restaurant Prat del Roure</small></span><span>jun – jul 2021</span></div></section>
+
+    </div>
+    <div>
+      <section><h3>Idiomes</h3>
+        <div class="row"><span>Català</span><span>Natiu</span></div>
+        <div class="row"><span>Castellà</span><span>Natiu</span></div>
+        <div class="row"><span>Anglès</span><span>Avançat</span></div>
+        <div class="row"><span>Francès</span><span>Bàsic</span></div></section>
+      <section><h3>Dades personals</h3>
+        <div class="row"><span>Ubicació</span><span>Barcelona · Andorra</span></div>
+        <div class="row"><span>Correu</span><span><a href="mailto:xavibaromoles@gmail.com">xavibaromoles@gmail.com</a></span></div>
+        <div class="row"><span>Telèfon</span><span><a href="tel:+376666233">00 376 666 233</a></span></div>
+        <div class="row"><span>Web</span><span><a href="https://xbaromoles.github.io">xbaromoles.github.io</a></span></div>
+        <div class="row ph"><span>LinkedIn</span><span>[afegir]</span></div>
+        <div class="row ph"><span>Instagram</span><span>[afegir]</span></div></section>
+    </div>
+  </div>
+  <div class="ft"><span>Xavi Baró · Portfoli 2026</span><span>03</span></div>
+</section>
+
+<!-- ============ 04 INDEX ============ -->
+<section class="pg" id="index">
+  <h2 class="t ix-h">Índex</h2>
+  <div class="ix-g">
+    <a class="ix-c" href="#tanit"><div class="im"><img src="../../img/tanit-hero.jpg" alt="Tanit" style="object-position:40% 50%"></div>
+      <div class="meta"><span class="n">01</span><span class="t tt">Tanit</span><span class="pp">p. 05</span></div><div class="ds">Mobiliari · ELISAVA × Kave Home</div></a>
+    <a class="ix-c" href="#aguantaflors"><div class="im"><img src="../../img/aguanta-2.jpg" alt="Aguantaflors" style="object-position:50% 40%"></div>
+      <div class="meta"><span class="n">02</span><span class="t tt">Aguantaflors</span><span class="pp">p. 10</span></div><div class="ds">Disseny d’objecte · Gerro</div></a>
+    <a class="ix-c" href="#kursiva"><div class="im"><img src="../../img/cadira-2.jpg" alt="Kursiva" style="object-position:50% 50%"></div>
+      <div class="meta"><span class="n">03</span><span class="t tt">Kursiva</span><span class="pp">p. 12</span></div><div class="ds">Mobiliari · Cadira</div></a>
+  </div>
+  <div class="ft"><span>Xavi Baró · Portfoli 2026</span><span>04</span></div>
+</section>
+
+<!-- ============ TANIT ============ -->
+<section class="pg" id="tanit">
+  <div class="pc-img l"><img src="../../img/tanit-hero.jpg" alt="Tanit al costat del llit" style="object-position:38% 50%"></div>
+  <div class="pc-t r">
+    <div class="pc-n">01</div>
+    <h2 class="t pc-tt">Tanit</h2>
+    <div class="pc-sub">Mobiliari · Tauleta de nit</div>
+    <div class="pc-txt">
+      <p>Tauleta de nit de xapa d’acer plegada i pi massís, desenvolupada a ELISAVA en col·laboració amb Kave Home.</p>
+      <p>Abans d’anar a dormir sempre passa el mateix: buides les butxaques, deixes el mòbil, tries què llegir i treus del llit la manta i el coixí que sobren. Tanit neix d’observar aquest ritual i de donar un lloc a cada gest.</p>
+      <dl class="pc-dl"><dt>Any</dt><dd>2026</dd><dt>Material</dt><dd>Xapa d’acer plegada, pi massís</dd><dt>Context</dt><dd>ELISAVA × Kave Home</dd></dl>
+    </div>
+  </div>
+  <div class="ft" style="left:calc(56% + var(--m))"><span><a href="#index">Índex</a></span><span>05</span></div>
+</section>
+
+<section class="pg">
+  <div class="hd k"><span><b class="acc">01</b> · Tanit</span><span>Concepte</span></div>
+  <div class="in" style="display:grid;grid-template-columns:640px 1fr 1fr;gap:40px">
+    <div style="display:flex;flex-direction:column">
+      <h3 class="t big">L’última<br>hora<br>del dia.</h3>
+      <div class="col-txt" style="margin-top:36px"><p>Una xapa d’acer plegada fa de sobre i de lateral, i en arribar a terra es doblega cap enfora i es converteix en safata. A dins, un cos de pi massís ordena la resta: prestatges oberts per al que fas servir cada nit, i una porta per al que no cal veure.</p></div>
+      <div class="collab" style="margin-top:auto"><div class="t">ELISAVA <i>×</i> Kave Home</div>
+        <p>Projecte desenvolupat a ELISAVA en col·laboració amb Kave Home: dissenyar una peça de mobiliari pensada per a la casa d’avui, amb criteris reals de marca, ús i fabricació.</p></div>
+    </div>
+    <div><img src="../../img/tanit-lamp.jpg" alt="Tanit amb el llum de lectura"></div>
+    <div class="rows"><div class="r"><div style="flex:1"><img src="../../img/tanit-seat.jpg" alt="Tanit en ús"></div></div><div class="r"><div style="flex:1"><img src="../../img/tanit-read.jpg" alt="Llegint al llit" style="object-position:50% 30%"></div></div></div>
+  </div>
+  <div class="ft"><span><a href="#index">Índex</a></span><span>06</span></div>
+</section>
+
+<section class="pg dark">
+  <div class="hd k" style="color:var(--bone)"><span><b class="acc">01</b> · Tanit</span><span>En ús</span></div>
+  <div class="in rows">
+    <div class="r"><div style="flex:1.5 1 0"><img src="../../img/tanit-mag.jpg" alt=""></div><div style="flex:.75 1 0"><img src="../../img/tanit-s1.jpg" alt=""></div><div style="flex:.75 1 0"><img src="../../img/tanit-s5.jpg" alt=""></div><div style="flex:.75 1 0"><img src="../../img/tanit-back.jpg" alt=""></div></div>
+    <div class="r"><div style="flex:1.5 1 0"><img src="../../img/tanit-wood.jpg" alt=""></div><div style="flex:1.5 1 0"><img src="../../img/tanit-room.jpg" alt=""></div></div>
+  </div>
+  <div class="ft"><span><a href="#index">Índex</a></span><span>07</span></div>
+</section>
+
+<section class="pg">
+  <div class="hd k"><span><b class="acc">01</b> · Tanit</span><span>Construcció</span></div>
+  <div class="in" style="display:grid;grid-template-columns:640px 1fr;gap:64px">
+    <div style="display:flex;flex-direction:column">
+      <h3 class="t big">Acer<br>i pi massís.</h3>
+      <div class="col-txt" style="margin-top:36px">
+        <p>Dos materials amb pes, triats per durar. Tanit s’assenta a terra amb aplom, es nota sòlida al tacte i no es mou quan t’hi recolzes: té la presència d’una peça feta de veritat.</p>
+        <p>Un moble com els d’abans, pensat per a tota la vida. La xapa d’acer, plegada d’una sola peça, fa d’estructura i de pell. El pi, al natural, deixa a la vista els nusos i la veta, i amb els anys guanya caràcter.</p>
+      </div>
+      <dl class="pc-dl" style="margin-top:auto"><dt>Programa</dt><dd>Safata, prestatges oberts i armari amb porta</dd><dt>Model 3D</dt><dd><a href="https://xbaromoles.github.io/#p02" style="border-bottom:1px solid">Girar-lo a la web ↗</a></dd></dl>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div style="background:#e8e3da"><img src="3d-a.jpg" alt="Model 3D de Tanit" style="object-fit:contain"></div>
+      <div style="background:#e8e3da"><img src="3d-b.jpg" alt="Model 3D de Tanit amb la porta oberta" style="object-fit:contain"></div>
+    </div>
+  </div>
+  <div class="ft"><span><a href="#index">Índex</a></span><span>08</span></div>
+</section>
+
+<section class="pg dark">
+  <div class="hd k" style="color:var(--bone)"><span><b class="acc">01</b> · Tanit</span><span>Procés</span></div>
+  <div class="in" style="display:grid;grid-template-columns:520px repeat(3,1fr);gap:24px">
+    <div style="display:flex;flex-direction:column;padding-right:24px">
+      <h3 class="t big">Del<br>taller<br>a la peça.</h3>
+      <div class="col-txt" style="margin-top:36px;font-size:21px"><p>Projecte individual a ELISAVA, dins de la col·laboració amb Kave Home. Del primer esbós al prototip a escala real i a la sessió de fotos.</p></div>
+      <div class="tasks" style="margin-top:auto"><span>Observació d’ús</span><span>Concepte</span><span>Esbossos</span><span>Plànols</span><span>Prototip</span><span>Direcció de fotografia</span></div>
+    </div>
+    <div><img src="../../img/tanit-p1.jpg" alt="Polir"></div>
+    <div><img src="../../img/tanit-p2.jpg" alt="Muntar les frontisses"></div>
+    <div><img src="../../img/tanit-p3.jpg" alt="Sessió de fotos"></div>
+  </div>
+  <div class="ft"><span><a href="#index">Índex</a></span><span>09</span></div>
+</section>
+
+<!-- ============ AGUANTAFLORS ============ -->
+<section class="pg" id="aguantaflors" style="background:#e3ddd3">
+  <div class="pc-img r"><img src="../../img/aguanta-2.jpg" alt="Aguantaflors amb un clavell" style="object-position:50% 45%"></div>
+  <div class="pc-t l">
+    <div class="pc-n">02</div>
+    <h2 class="t pc-tt" style="font-size:150px">Aguanta&shy;flors</h2>
+    <div class="pc-sub">Disseny d’objecte · Gerro</div>
+    <div class="pc-txt">
+      <p>Gerro escultòric d’espuma de poliuretà pintada, amb un tub de metacrilat amagat a dins.</p>
+      <p>A Identitat Personal l’encàrrec era ressignificar un objecte quotidià a partir dels meus interessos. Vaig triar el gerro i el vaig tractar com un marc: un bloc que amaga la tija perquè la flor sembli néixer de la pedra.</p>
+      <dl class="pc-dl"><dt>Any</dt><dd>2026</dd><dt>Material</dt><dd>Espuma de poliuretà pintada, metacrilat</dd><dt>Context</dt><dd>ELISAVA · Identitat Personal</dd></dl>
+    </div>
+  </div>
+  <div class="ft" style="right:calc(56% + var(--m))"><span><a href="#index">Índex</a></span><span>10</span></div>
+</section>
+
+<section class="pg">
+  <div class="hd k"><span><b class="acc">02</b> · Aguantaflors</span><span>Concepte i construcció</span></div>
+  <div class="in" style="display:grid;grid-template-columns:1fr 600px 1fr;gap:48px">
+    <div><img src="../../img/aguanta-3.jpg" alt="Detall de la ranura i el sòcol"></div>
+    <div style="display:flex;flex-direction:column">
+      <h3 class="t big">Un marc<br>per a<br>la flor.</h3>
+      <div class="col-txt" style="margin-top:36px;font-size:22px">
+        <p>M’interessa l’arquitectura sòbria, la que treballa amb pocs materials i volums nets. Aguantaflors porta aquesta idea a un objecte petit: tot és gris i mineral, i l’únic color el posa la flor.</p>
+        <p>Sembla formigó, però és espuma de poliuretà pintada: pesa poc i es mou amb una mà. A dins, un tub de metacrilat conté l’aigua i manté la tija recta. Una ranura horitzontal parteix el bloc i una base inclinada el separa del terra, com un edifici sobre el seu sòcol.</p>
+      </div>
+      <dl class="pc-dl" style="margin-top:auto"><dt>Referents</dt><dd>Van Duysen, Liaigre, Riva 1920, Porsche Design</dd></dl>
+    </div>
+    <div><img src="../../img/aguanta-1.jpg" alt="Aguantaflors amb una dàlia" style="object-position:50% 40%"></div>
+  </div>
+  <div class="ft"><span><a href="#index">Índex</a></span><span>11</span></div>
+</section>
+
+<!-- ============ KURSIVA ============ -->
+<section class="pg" id="kursiva">
+  <div class="pc-img l" style="width:46%"><img src="../../img/cadira-3.jpg" alt="Xavi Baró assegut a Kursiva" style="object-position:50% 40%"></div>
+  <div class="pc-t r" style="width:calc(54% - 2*var(--m))">
+    <div class="pc-n">03</div>
+    <h2 class="t pc-tt">Kursiva</h2>
+    <div class="pc-sub">Mobiliari · Cadira</div>
+    <div style="display:grid;grid-template-columns:1fr 340px;gap:40px;margin-top:auto;align-items:end">
+      <div class="pc-txt" style="margin-top:0">
+        <p>Una cadira de contraxapat de 10 mm, encaixada i cargolada a mà. L’encàrrec era reinterpretar la cadira Robin d’IKEA.</p>
+        <p>Els dos laterals es creuen en X. Amb només dues peces la cadira té quatre punts de suport, i aquesta diagonal, com una lletra inclinada, li dona el nom.</p>
+        <dl class="pc-dl"><dt>Any</dt><dd>2026</dd><dt>Material</dt><dd>Contraxapat de 10 mm, cargols Spax</dd><dt>Context</dt><dd>ELISAVA · Disseny de producte</dd></dl>
+      </div>
+      <div style="height:420px"><img src="../../img/cadira-2.jpg" alt="Kursiva de perfil"></div>
+    </div>
+  </div>
+  <div class="ft" style="left:calc(46% + var(--m))"><span><a href="#index">Índex</a></span><span>12</span></div>
+</section>
+
+<section class="pg">
+  <div class="hd k"><span><b class="acc">03</b> · Kursiva</span><span>Procés</span></div>
+  <div class="in" style="display:grid;grid-template-columns:560px 1fr;gap:56px">
+    <div style="display:flex;flex-direction:column">
+      <h3 class="t big">Del<br>paper a<br>l’encaix.</h3>
+      <div class="col-txt" style="margin-top:36px;font-size:22px"><p>Vaig partir de referents de cadires de contraxapat amb línies diagonals i respatller petit. Dels esbossos vaig passar a cinc maquetes per provar proporcions i encaixos, i d’aquí als plànols de tall.</p></div>
+      <div class="quote" style="margin-top:auto">“A fresh take on an IKEA Ibérica classic.”<cite>— ELISAVA</cite></div>
+    </div>
+    <div class="rows">
+      <div class="r"><div style="flex:1.3 1 0;background:#fff"><img src="../../img/cadira-sk.jpg" alt="Esbossos" style="object-fit:contain"></div><div style="flex:1.33 1 0;background:#fff"><img src="../../img/cadira-pla.jpg" alt="Plànols de tall" style="object-fit:contain"></div></div>
+      <div class="r"><div style="flex:1"><img src="../../img/cadira-maq.jpg" alt="Cinc maquetes"></div></div>
+    </div>
+  </div>
+  <div class="ft"><span><a href="#index">Índex</a></span><span>13</span></div>
+</section>
+
+<section class="pg dark">
+  <div class="hd k" style="color:var(--bone)"><span><b class="acc">03</b> · Kursiva</span><span>Construcció</span></div>
+  <div class="in" style="display:grid;grid-template-columns:520px 1fr 1fr 1.25fr;gap:24px">
+    <div style="display:flex;flex-direction:column;padding-right:24px">
+      <h3 class="t big">Fet<br>al taller.</h3>
+      <div class="col-txt" style="margin-top:36px;font-size:21px"><p>Els plans s’encaixen per ranures i es fixen amb cargols Spax vistos, de 4×16 mm a l’estructura i de 4×35 mm als llistons del seient: no s’amaguen, formen part del dibuix.</p>
+        <p class="mut" style="font-size:18px">Projecte d’ELISAVA (Disseny de producte, grup 6). Disseny i construcció: Xavi Baró.</p></div>
+      <div class="tasks" style="margin-top:auto"><span>Referents</span><span>Esbossos</span><span>5 maquetes</span><span>Plànols de tall</span><span>Construcció</span><span>Fotografia</span></div>
+    </div>
+    <div><img src="../../img/cadira-p1.jpg" alt="Muntatge al taller"></div>
+    <div><img src="../../img/cadira-p2.jpg" alt="Primer prototip complet"></div>
+    <div><img src="../../img/cadira-1.jpg" alt="Kursiva acabada"></div>
+  </div>
+  <div class="ft"><span><a href="#index">Índex</a></span><span>14</span></div>
+</section>
+
+<!-- ============ CONTACTE ============ -->
+<section class="pg dark" id="contacte">
+  <h2 class="t end-h">Gràcies<span class="acc">.</span></h2>
+  <div class="end-c">
+    <div><div class="k acc" style="margin-bottom:12px">Correu</div><a href="mailto:xavibaromoles@gmail.com">xavibaromoles@gmail.com</a></div>
+    <div><div class="k acc" style="margin-bottom:12px">Telèfon</div><a href="tel:+376666233">00 376 666 233</a></div>
+    <div><div class="k acc" style="margin-bottom:12px">Web</div><a href="https://xbaromoles.github.io">xbaromoles.github.io</a></div>
+    <div><div class="k acc" style="margin-bottom:12px">LinkedIn · Instagram</div><span class="ph">[afegir]</span></div>
+  </div>
+  <div class="ft"><span>Xavi Baró · Dissenyador de producte · ELISAVA</span><span>15</span></div>
+</section>
+
+</body>
+</html>
